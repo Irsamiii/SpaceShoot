@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://fo4ty73ph3k8"]
+
+[ext_resource type="Texture2D" uid="uid://bxnrs52e5pyqp" path="res://graphics/Backgrounds/blue.png" id="1_w8frs"]
+[ext_resource type="PackedScene" uid="uid://8p1yvuc4go0h" path="res://scenes/player.tscn" id="2_mx8sn"]
+[ext_resource type="PackedScene" uid="uid://cjgcypln23lnx" path="res://scenes/meteor.tscn" id="3_ppgk2"]
+
+[node name="Level" type="Node2D" unique_id=30673315]
+
+[node name="BG" type="Sprite2D" parent="." unique_id=1596378690]
+position = Vector2(641.00006, 362)
+scale = Vector2(5.6093745, 3.3828127)
+texture = ExtResource("1_w8frs")
+
+[node name="Player" parent="." unique_id=1209729703 instance=ExtResource("2_mx8sn")]
+
+[node name="Meteor" parent="." unique_id=235758525 instance=ExtResource("3_ppgk2")]
+position = Vector2(472, 223)
