@@ -2,7 +2,13 @@
 
 [ext_resource type="Texture2D" uid="uid://vd0khjfbw12q" path="res://graphics/PNG/Meteors/meteorBrown_big2.png" id="1_tcwo0"]
 
-[node name="Meteor" type="Node2D" unique_id=235758525]
+[sub_resource type="CircleShape2D" id="CircleShape2D_ql73s"]
+radius = 36.05551
+
+[node name="Meteor" type="Area2D" unique_id=1759160915]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1515997483]
 texture = ExtResource("1_tcwo0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2109223377]
+shape = SubResource("CircleShape2D_ql73s")

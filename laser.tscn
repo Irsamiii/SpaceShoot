@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://yfmkfd0mtci1"]
+
+[node name="Laser" type="Area2D" unique_id=1892513756]

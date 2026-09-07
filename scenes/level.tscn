@@ -4,6 +4,12 @@
 [ext_resource type="PackedScene" uid="uid://8p1yvuc4go0h" path="res://scenes/player.tscn" id="2_mx8sn"]
 [ext_resource type="PackedScene" uid="uid://cjgcypln23lnx" path="res://scenes/meteor.tscn" id="3_ppgk2"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ql73s"]
+size = Vector2(81.25, 721)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w8frs"]
+size = Vector2(1439, 75)
+
 [node name="Level" type="Node2D" unique_id=30673315]
 
 [node name="BG" type="Sprite2D" parent="." unique_id=1596378690]
@@ -12,6 +18,31 @@ scale = Vector2(5.6093745, 3.3828127)
 texture = ExtResource("1_w8frs")
 
 [node name="Player" parent="." unique_id=1209729703 instance=ExtResource("2_mx8sn")]
+position = Vector2(92, 469)
 
 [node name="Meteor" parent="." unique_id=235758525 instance=ExtResource("3_ppgk2")]
 position = Vector2(472, 223)
+
+[node name="Borders" type="Node2D" parent="." unique_id=1942398670]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Borders" unique_id=1927043930]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/StaticBody2D" unique_id=928281634]
+position = Vector2(1314, 365)
+shape = SubResource("RectangleShape2D_ql73s")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="Borders" unique_id=814878546]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/StaticBody2D2" unique_id=1605686998]
+position = Vector2(-39.375, 360)
+shape = SubResource("RectangleShape2D_ql73s")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="Borders" unique_id=448722806]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders/StaticBody2D3" unique_id=101242988]
+position = Vector2(639, -36)
+shape = SubResource("RectangleShape2D_w8frs")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Borders/StaticBody2D3" unique_id=1892165704]
+position = Vector2(639.5, 758)
+shape = SubResource("RectangleShape2D_w8frs")
