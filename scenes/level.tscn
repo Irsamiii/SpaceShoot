@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://fo4ty73ph3k8"]
 
+[ext_resource type="Script" uid="uid://urn7amsenyyo" path="res://scenes/level.gd" id="1_mx8sn"]
 [ext_resource type="Texture2D" uid="uid://bxnrs52e5pyqp" path="res://graphics/Backgrounds/blue.png" id="1_w8frs"]
 [ext_resource type="PackedScene" uid="uid://8p1yvuc4go0h" path="res://scenes/player.tscn" id="2_mx8sn"]
 [ext_resource type="PackedScene" uid="uid://cjgcypln23lnx" path="res://scenes/meteor.tscn" id="3_ppgk2"]
@@ -11,6 +12,7 @@ size = Vector2(81.25, 721)
 size = Vector2(1439, 75)
 
 [node name="Level" type="Node2D" unique_id=30673315]
+script = ExtResource("1_mx8sn")
 
 [node name="BG" type="Sprite2D" parent="." unique_id=1596378690]
 position = Vector2(641.00006, 362)
@@ -46,3 +48,7 @@ shape = SubResource("RectangleShape2D_w8frs")
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="Borders/StaticBody2D3" unique_id=1892165704]
 position = Vector2(639.5, 758)
 shape = SubResource("RectangleShape2D_w8frs")
+
+[node name="Timer" type="Timer" parent="." unique_id=1765768699]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

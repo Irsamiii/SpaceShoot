@@ -1,3 +1,15 @@
 [gd_scene format=3 uid="uid://yfmkfd0mtci1"]
 
+[ext_resource type="Texture2D" uid="uid://fwqqrnwypvgl" path="res://graphics/PNG/Lasers/laserRed01.png" id="1_fn5yt"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ql73s"]
+radius = 3.0
+height = 52.0
+
 [node name="Laser" type="Area2D" unique_id=1892513756]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=236655844]
+texture = ExtResource("1_fn5yt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1956643225]
+shape = SubResource("CapsuleShape2D_ql73s")
